@@ -26,7 +26,8 @@ Gothening
 
 ## 图片
 
-https://github.com/gothening/raid-glowing/blob/main/assets/cover/cover.png
+Fabric 1.21.1 测试世界实拍。石砖墙后可见两名袭击成员的轮廓，普通掠夺者没有发光。
+https://raw.githubusercontent.com/gothening/raid-glowing/main/assets/gallery/raid.png
 
 ## 物品与实体
 

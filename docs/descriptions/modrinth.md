@@ -24,7 +24,9 @@ Dedicated-server checks passed on Forge 47.4.12 for 1.20.1, NeoForge 21.1.259 fo
 
 ## Gallery
 
-[Project cover](https://github.com/gothening/raid-glowing/blob/main/assets/cover/cover.png)
+![Two raiders outlined behind a stone brick wall](https://raw.githubusercontent.com/gothening/raid-glowing/main/assets/gallery/raid.png)
+
+Fabric 1.21.1 test world. Two incoming raiders are visible through the wall. The ordinary pillager has no outline.
 
 ## Source
 
