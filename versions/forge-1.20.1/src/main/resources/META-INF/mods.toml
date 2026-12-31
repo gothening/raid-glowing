@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="raidglowing"
+version="0.1.0"
+displayName="Raid Glowing"
+[[dependencies.raidglowing]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.12,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.raidglowing]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
